@@ -1,0 +1,25 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "@egoist/tailwindcss-icons": "^1.8.2",
+        "@iconify/json": "^2.2.298",
+        "@iconify/tailwind": "^1.2.0",
+        "@tailwindcss/aspect-ratio": "^0.4.2",
+        "autoprefixer": "^10.4.20",
+        "axios": "^1.7.4",
+        "concurrently": "^9.0.1",
+        "daisyui": "^4.12.23",
+        "laravel-vite-plugin": "^1.0",
+        "postcss": "^8.4.49",
+        "tailwindcss": "^3.4.16",
+        "vite": "^5.0"
+    },
+    "dependencies": {
+        "tw-elements": "^2.0.0"
+    }
+}

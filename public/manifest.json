@@ -1,0 +1,17 @@
+{
+    "name": "Ruang Mager",
+    "short_name": "Ruang Mager",
+    "start_url": "/",
+    "background_color": "#04b53c",
+    "description": "Aplikasi antar jemput kaum mager",
+    "display": "standalone",
+    "theme_color": "#04b53c",
+    "icons": [
+        {
+            "src": "logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}

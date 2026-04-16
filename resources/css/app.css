@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.menu-item {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+@keyframes bounce {
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-10px);
+    }
+
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.cart-bounce {
+    animation: bounce 0.5s;
+}
+
+/* Hamburger menu animation */
+#menu-button.active #line1 {
+    transform: rotate(45deg) translate(0.3rem, 0.5rem);
+}
+
+#menu-button.active #line2 {
+    opacity: 0;
+    transform: translateX(1rem);
+}
+
+#menu-button.active #line3 {
+    transform: rotate(-45deg) translate(0.3rem, -0.5rem);
+}
+
+/* Mobile menu visibility */
+#mobile-menu.show {
+    visibility: visible;
+}
+
+#mobile-menu.show #menu-backdrop {
+    opacity: 1;
+}
+
+#mobile-menu.show > div:last-child {
+    transform: translateX(0);
+}
+
+
+
+/* cart */
+#cart.show {
+    visibility: visible;
+}
+
+#cart.show>div {
+    opacity: 1;
+}
+
+#cart.show>div>div {
+    transform: translateX(0);
+}
